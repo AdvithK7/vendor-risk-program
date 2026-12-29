@@ -1,0 +1,8 @@
+id,question,risk,existing_control,inherent_l,inherent_i,residual_l,residual_i,treatment,owner,due,status
+R1,Q1,Admin account takeover exposes member data,MFA on 9 of 12 admins,4,5,3,5,Enforce MFA on all admins,CloudAdmin Co,2027-01-31,Open
+R2,Q2,Unneeded access is not removed,Past access review,4,4,3,4,Complete review and repeat quarterly,CloudAdmin Co,2027-02-28,Open
+R3,Q4,Late notice delays incident response and APRA reporting,5 business day clause,4,4,3,4,Amend contract to 24 hours,Banksia business owner,2027-03-31,Open
+R4,Q5,Known High weaknesses are exploited,Annual penetration test,4,5,3,5,Fix findings and provide retest,CloudAdmin Co,2027-02-28,Open
+R5,Q7,Member data cannot be restored,Daily backups,4,5,3,5,Run and record a restore test,CloudAdmin Co,2027-02-28,Open
+R6,Q8,Undisclosed offshore firm mishandles data,None evidenced,3,4,3,4,Disclose and assess the support firm,Banksia Risk and Compliance,2027-02-28,Open
+R7,Q9,Data is kept or lost at exit,Claimed deletion,3,4,2,4,Agree a documented exit plan,Banksia business owner,2027-06-30,Open
